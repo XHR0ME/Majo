@@ -1,40 +1,32 @@
-# Singer Template
+# Маджо
 [English](README.md) | [Русский](README.ru.md)
 
-![Avatar](/image.png)
+![Avatar](/postermajo.png)
 
-Хороший пример: [Awata Weak](https://github.com/hhskt/Awata_Weak)
+Виртуальная певица со звонким голосом. Разнообразные вокальные режимы позволяют передавать различные эмоции на восьми разных языках!
 
-Какое-то описание на русском
+Родной язык: русский
+
+Предусмотрено 5 различных вокальных режимов:
+
+- Standard (Стандартный), Dynamic (Динамичный), Vivid (Яркий), Languid (Томный), Mellow (Мягкий).
 
 ## Основная информация
-- Пол: Тест
-- Рост: 111м
-- Вес: 222г
-- Возраст: 33
+- Пол: Женский
+- Рост: 170см
+- Вес: 60кг
+- Возраст: 21
 
 ## Условия использования
-- Контент 18+: Хз
-- Коммерческое использование войсбанка: Разрешено
-- Коммерческое использование персонажа: Требуется разрешение
-- Применяются ли эти условия к производным персонажам/голосам: Да
+- *(Скачивая этот голосовой банк, вы автоматически соглашаетесь со всеми нижеследующими условиями использования.)*
 
 ## Группы
-- testgroup1
-- testgroup2
 
-## First test bank
-Описание 1
+## Majo-v100
+
 - Тип: Diffsinger
-- Языки: Русский, Японский
+- Языки: Русский, Японский, Английский, Китайский, Корейский, Португальско-бразильский, Французский, Испанский.
 
-## Second test bank
-Описание 2
-- Тип: UTAU
-- Языки: Английский
 
 ## Видео
-[![Watch the video](https://img.youtube.com/vi/k4T8HeK-ZIg/mqdefault.jpg)](https://youtu.be/k4T8HeK-ZIg)
-[![Watch the video](https://img.youtube.com/vi/k4T8HeK-ZIg/mqdefault.jpg)](https://youtu.be/k4T8HeK-ZIg)
-[![Watch the video](https://img.youtube.com/vi/k4T8HeK-ZIg/mqdefault.jpg)](https://youtu.be/StlZnXhwnk4)
-[![Watch the video](https://img.youtube.com/vi/k4T8HeK-ZIg/mqdefault.jpg)](https://youtu.be/k4T8HeK-ZIg)
+[![Watch the video](https://img.youtube.com/vi/TcgImRD-_ss/mqdefault.jpg)](https://www.youtube.com/watch?v=TcgImRD-_ss)
