@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
-![Avatar](/image.png)
+![Avatar](/postermajo.png)
 
 A female virtual singer with a vivid voice. Diverse vocal modes make it possible to achieve different emotions in eight different languages!
 
