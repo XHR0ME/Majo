@@ -3,7 +3,7 @@
 [English](README.md) | [Русский](README.ru.md)
 
 ![Avatar](/postermajo.png)
-
+Must be downloaded #S_00-CORE for the #SOUND voicebanks to function. Pay close attention to the versions of both the core and the voicebank when downloading.
 A female virtual singer with a vivid voice. Diverse vocal modes make it possible to achieve different emotions in eight different languages!
 
 Native language: Russian
