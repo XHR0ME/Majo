@@ -11,6 +11,7 @@ Features 5 different vocal modes:
 
 - Standard, Dynamic, Vivid, Languid, Mellow.
 
+
 ## General information
 - Gender: Female
 - Height: 170cm
@@ -25,7 +26,7 @@ Features 5 different vocal modes:
 ## Diffsinger Voicebank
 Diffsinger
 - Type: Diffsinger
-- Languages: Russian, Japanese, English, Chinese, Korean, Portuguese, French, Spanish
+- Languages: Russian, Japanese, English, Chinese, Korean, Portuguese, French, Spanish.
 
 ## Videos
 [![Watch the video](https://img.youtube.com/vi/TcgImRD-_ss/mqdefault.jpg)](https://www.youtube.com/watch?v=TcgImRD-_ss)
