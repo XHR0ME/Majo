@@ -19,12 +19,14 @@ Features 5 different vocal modes:
 - Age: 21
 
 ## Terms of use
+
 - (By downloading this, you automatically agree to all of the following terms of use.)
 
 ## Groups
 
 ## Diffsinger Voicebank
 Diffsinger
+
 - Type: Diffsinger
 - Languages: Russian, Japanese, English, Chinese, Korean, Portuguese, French, Spanish.
 
